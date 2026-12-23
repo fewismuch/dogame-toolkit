@@ -130,7 +130,7 @@ export function NormalMapModule() {
             <div className="text-xs font-semibold text-ink">
               {tr('上传 2D 精灵贴图', 'Upload 2D Sprite')}
             </div>
-            <div className="truncate font-mono text-[11px] text-ink-dim">
+            <div className="truncate font-mono text-[13px] text-ink-dim">
               {fileName || tr('推荐使用透明背景 PNG', 'Transparent PNG recommended')}
             </div>
           </div>
@@ -155,7 +155,7 @@ export function NormalMapModule() {
                   key={mode}
                   type="button"
                   onClick={() => setHeightSource(mode)}
-                  className={`rounded py-1 text-[11px] font-medium ${
+                  className={`rounded py-1 text-[13px] font-medium ${
                     heightSource === mode ? 'bg-accent/20 text-accent' : 'text-ink-muted'
                   }`}
                 >
@@ -229,7 +229,7 @@ export function NormalMapModule() {
         >
           <div className="flex items-center gap-2">
             <Sun className="h-4 w-4 text-accent" />
-            <span className="text-[11px] text-ink-muted">{tr('光源颜色', 'Light Color')}</span>
+            <span className="text-[13px] text-ink-muted">{tr('光源颜色', 'Light Color')}</span>
             <input
               type="color"
               value={lightColorHex}
@@ -304,7 +304,7 @@ export function NormalMapModule() {
               <span className="text-xs font-medium text-ink">
                 {tr('拖拽精灵 PNG 到此处生成法线', 'Drop sprite PNG here to generate normal map')}
               </span>
-              <span className="font-mono text-[11px] text-ink-dim">
+              <span className="font-mono text-[13px] text-ink-dim">
                 {tr('适配 Godot CanvasTexture Normal Map', 'Ready for Godot CanvasTexture Normal Map')}
               </span>
             </button>

@@ -52,7 +52,7 @@ export function App() {
               <span className="font-mono text-sm font-bold tracking-tight text-ink">
                 DOGAME TOOLKIT
               </span>
-              <span className="hidden sm:inline font-mono text-[10px] tracking-widest text-ink-dim uppercase">
+              <span className="hidden sm:inline font-mono text-[12px] tracking-widest text-ink-dim uppercase">
                 v0.2
               </span>
             </div>
@@ -81,7 +81,7 @@ export function App() {
           <button
             type="button"
             onClick={toggleLang}
-            className="inline-flex items-center gap-1.5 rounded-lg border border-line bg-surface-1 px-2.5 py-1.5 font-mono text-[11px] font-medium text-ink-muted transition-colors hover:border-accent/50 hover:text-ink"
+            className="inline-flex items-center gap-1.5 rounded-lg border border-line bg-surface-1 px-2.5 py-1.5 font-mono text-[13px] font-medium text-ink-muted transition-colors hover:border-accent/50 hover:text-ink"
             title={tr('切换界面语言（中文 / English）', 'Switch language (中文 / English)')}
           >
             <Languages className="h-3.5 w-3.5 text-accent" />
@@ -107,7 +107,7 @@ export function App() {
           </button>
 
           <span
-            className="hidden sm:inline-flex items-center gap-1.5 rounded-lg border border-emerald-200 bg-emerald-50 px-2.5 py-1 font-mono text-[11px] font-medium text-emerald-700 dark:border-emerald-800/70 dark:bg-emerald-950/40 dark:text-emerald-300"
+            className="hidden sm:inline-flex items-center gap-1.5 rounded-lg border border-emerald-200 bg-emerald-50 px-2.5 py-1 font-mono text-[13px] font-medium text-emerald-700 dark:border-emerald-800/70 dark:bg-emerald-950/40 dark:text-emerald-300"
             title={tr(
               '所有处理均在本地浏览器完成，绝不上传服务器',
               'All processing runs locally in your browser with zero uploads',
@@ -128,7 +128,7 @@ export function App() {
                 <div className="flex flex-wrap items-center gap-2">
                   <h1 className="text-lg font-bold tracking-tight text-ink">{activeTitle}</h1>
                   {lang === 'zh' && (
-                    <span className="rounded-md bg-surface-2 px-2 py-0.5 font-mono text-[10px] font-medium text-ink-muted">
+                    <span className="rounded-md bg-surface-2 px-2 py-0.5 font-mono text-[12px] font-medium text-ink-muted">
                       {activeTool.enName}
                     </span>
                   )}

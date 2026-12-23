@@ -360,7 +360,7 @@ export function SfxModule() {
             <button
               type="button"
               onClick={() => setPlinkCat('all')}
-              className={`rounded-lg px-2.5 py-1 text-[11px] font-medium transition-colors ${
+              className={`rounded-lg px-2.5 py-1 text-[13px] font-medium transition-colors ${
                 plinkCat === 'all'
                   ? 'bg-accent text-white'
                   : 'border border-line bg-surface-1 text-ink-muted hover:text-ink'
@@ -373,7 +373,7 @@ export function SfxModule() {
                 key={cat.id}
                 type="button"
                 onClick={() => setPlinkCat(cat.id)}
-                className={`rounded-lg px-2.5 py-1 text-[11px] font-medium transition-colors ${
+                className={`rounded-lg px-2.5 py-1 text-[13px] font-medium transition-colors ${
                   plinkCat === cat.id
                     ? 'bg-accent text-white'
                     : 'border border-line bg-surface-1 text-ink-muted hover:text-ink'
@@ -388,7 +388,7 @@ export function SfxModule() {
             <button
               type="button"
               onClick={() => setSonicGroup('全部')}
-              className={`rounded-lg px-2.5 py-1 text-[11px] font-medium transition-colors ${
+              className={`rounded-lg px-2.5 py-1 text-[13px] font-medium transition-colors ${
                 sonicGroup === '全部'
                   ? 'bg-accent text-white'
                   : 'border border-line bg-surface-1 text-ink-muted hover:text-ink'
@@ -401,7 +401,7 @@ export function SfxModule() {
                 key={g.id}
                 type="button"
                 onClick={() => setSonicGroup(g.id)}
-                className={`rounded-lg px-2.5 py-1 text-[11px] font-medium transition-colors ${
+                className={`rounded-lg px-2.5 py-1 text-[13px] font-medium transition-colors ${
                   sonicGroup === g.id
                     ? 'bg-accent text-white'
                     : 'border border-line bg-surface-1 text-ink-muted hover:text-ink'
@@ -439,17 +439,17 @@ export function SfxModule() {
                       <span className="truncate font-mono text-xs font-semibold text-ink">
                         {item.name}
                       </span>
-                      <span className="shrink-0 font-mono text-[10px] text-ink-dim">
+                      <span className="shrink-0 font-mono text-[12px] text-ink-dim">
                         {Math.round(item.duration * 1000)}ms
                       </span>
                     </div>
-                    <p className="line-clamp-2 text-[11px] leading-snug text-ink-muted">
+                    <p className="line-clamp-2 text-[13px] leading-snug text-ink-muted">
                       {item.desc}
                     </p>
                   </button>
 
                   <div className="mt-2.5 flex items-center justify-between border-t border-line/60 pt-2">
-                    <span className="font-mono text-[10px] text-ink-dim">
+                    <span className="font-mono text-[12px] text-ink-dim">
                       {catInfo ? (lang === 'zh' ? catInfo.label : catInfo.enTitle) : item.cat}
                     </span>
                     <div className="flex items-center gap-1">
@@ -506,7 +506,7 @@ export function SfxModule() {
                     className="flex min-w-0 flex-1 items-center gap-1.5 text-left"
                   >
                     <Volume2 className="h-3.5 w-3.5 shrink-0 text-accent" />
-                    <span className="truncate font-mono text-[11px] font-medium text-ink">
+                    <span className="truncate font-mono text-[13px] font-medium text-ink">
                       {item.name}
                     </span>
                   </button>
@@ -524,7 +524,7 @@ export function SfxModule() {
               )
             })}
             {filteredSonic.length > 240 && (
-              <div className="col-span-full rounded-lg bg-surface-2 px-3 py-2 text-center font-mono text-[11px] text-ink-muted">
+              <div className="col-span-full rounded-lg bg-surface-2 px-3 py-2 text-center font-mono text-[13px] text-ink-muted">
                 {tr(
                   `当前显示前 240 / ${filteredSonic.length} 个 UI 音效，输入关键词可快速筛选全部 852 项。`,
                   `Showing first 240 of ${filteredSonic.length} UI sounds. Search to filter all 852 items.`,
@@ -552,7 +552,7 @@ export function SfxModule() {
               <div className="truncate font-mono text-xs font-bold text-ink">
                 {bank === 'game' ? selectedPlink : selectedSonic}
               </div>
-              <div className="truncate text-[11px] text-ink-dim">
+              <div className="truncate text-[13px] text-ink-dim">
                 {bank === 'game'
                   ? selectedPlinkInfo?.desc || tr('游戏反馈音效', 'Game Feedback SFX')
                   : tr('物理材质 UI 交互音效', 'Physical-Material UI Sound')}
@@ -579,7 +579,7 @@ export function SfxModule() {
               height={96}
               className="h-24 w-full rounded-lg border border-line bg-surface-1"
             />
-            <div className="mt-2 flex items-center justify-between font-mono text-[10px] text-ink-dim">
+            <div className="mt-2 flex items-center justify-between font-mono text-[12px] text-ink-dim">
               <span>
                 {tr('时长：', 'Dur: ')}
                 {activePreview ? `${activePreview.durationMs} ms` : tr('点击录制查看', 'Capture to inspect')}
@@ -610,7 +610,7 @@ export function SfxModule() {
                       setVariant(idx)
                       handleSelectPlink(selectedPlink, idx)
                     }}
-                    className={`flex-1 rounded-md border py-1 font-mono text-[11px] font-medium transition-colors ${
+                    className={`flex-1 rounded-md border py-1 font-mono text-[13px] font-medium transition-colors ${
                       variant === idx
                         ? 'border-accent bg-accent text-white'
                         : 'border-line bg-surface-0 text-ink-muted hover:text-ink'
@@ -707,7 +707,7 @@ export function SfxModule() {
                     key={val}
                     type="button"
                     onClick={() => setSonicEmphasis(val)}
-                    className={`rounded py-1 text-[11px] font-medium ${
+                    className={`rounded py-1 text-[13px] font-medium ${
                       sonicEmphasis === val ? 'bg-accent text-white' : 'text-ink-muted'
                     }`}
                   >
@@ -723,7 +723,7 @@ export function SfxModule() {
                   <button
                     type="button"
                     onClick={() => setSonicDirection('forward')}
-                    className={`rounded py-1 text-[11px] ${
+                    className={`rounded py-1 text-[13px] ${
                       sonicDirection === 'forward' ? 'bg-accent text-white' : 'text-ink-muted'
                     }`}
                   >
@@ -732,7 +732,7 @@ export function SfxModule() {
                   <button
                     type="button"
                     onClick={() => setSonicDirection('back')}
-                    className={`rounded py-1 text-[11px] ${
+                    className={`rounded py-1 text-[13px] ${
                       sonicDirection === 'back' ? 'bg-accent text-white' : 'text-ink-muted'
                     }`}
                   >
@@ -842,7 +842,7 @@ export function SfxModule() {
 
         <p
           role="status"
-          className="rounded-lg border border-line bg-surface-1 px-3 py-2 text-[11px] leading-relaxed text-ink-muted"
+          className="rounded-lg border border-line bg-surface-1 px-3 py-2 text-[13px] leading-relaxed text-ink-muted"
         >
           {status ?? defaultStatus}
         </p>

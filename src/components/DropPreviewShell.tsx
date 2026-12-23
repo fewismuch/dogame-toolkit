@@ -139,7 +139,7 @@ export function DropPreviewShell({
 
         <div className="flex flex-wrap items-center gap-1.5">
           {/* Zoom selector */}
-          <div className="flex items-center rounded border border-line bg-surface-0 p-0.5 font-mono text-[11px]">
+          <div className="flex items-center rounded border border-line bg-surface-0 p-0.5 font-mono text-[13px]">
             <ZoomIn className="mx-1 h-3 w-3 text-ink-dim" />
             {ZOOM_OPTIONS.map((opt) => (
               <button
@@ -161,7 +161,7 @@ export function DropPreviewShell({
           <button
             type="button"
             onClick={() => setPixelated((v) => !v)}
-            className={`inline-flex items-center gap-1 rounded border px-2 py-1 font-mono text-[11px] transition-colors ${
+            className={`inline-flex items-center gap-1 rounded border px-2 py-1 font-mono text-[13px] transition-colors ${
               pixelated
                 ? 'border-accent/40 bg-accent-dim text-accent'
                 : 'border-line bg-surface-0 text-ink-muted hover:text-ink'
@@ -180,7 +180,7 @@ export function DropPreviewShell({
                 mode === 'checker' ? 'dark' : mode === 'dark' ? 'gray' : 'checker',
               )
             }
-            className="rounded border border-line bg-surface-0 px-2 py-1 font-mono text-[11px] text-ink-muted hover:text-ink transition-colors"
+            className="rounded border border-line bg-surface-0 px-2 py-1 font-mono text-[13px] text-ink-muted hover:text-ink transition-colors"
             title="切换背景底色（棋盘格 / 深黑 / 中灰）"
           >
             {backdrop === 'checker' ? 'BG:透明格' : backdrop === 'dark' ? 'BG:深黑' : 'BG:中灰'}
@@ -189,7 +189,7 @@ export function DropPreviewShell({
           <button
             type="button"
             onClick={() => inputRef.current?.click()}
-            className="inline-flex items-center gap-1 rounded border border-line-strong bg-surface-3 px-2.5 py-1 text-[11px] font-medium text-ink hover:border-accent/60 hover:text-accent transition-colors"
+            className="inline-flex items-center gap-1 rounded border border-line-strong bg-surface-3 px-2.5 py-1 text-[13px] font-medium text-ink hover:border-accent/60 hover:text-accent transition-colors"
           >
             <Upload className="h-3 w-3" />
             <span>上传</span>
@@ -199,7 +199,7 @@ export function DropPreviewShell({
             <button
               type="button"
               onClick={handleClear}
-              className="inline-flex items-center gap-1 rounded border border-line bg-surface-0 px-2 py-1 text-[11px] text-ink-muted hover:border-red-500/50 hover:text-red-400 transition-colors"
+              className="inline-flex items-center gap-1 rounded border border-line bg-surface-0 px-2 py-1 text-[13px] text-ink-muted hover:border-red-500/50 hover:text-red-400 transition-colors"
               title="清空当前预览"
             >
               <RotateCcw className="h-3 w-3" />
@@ -251,7 +251,7 @@ export function DropPreviewShell({
             </div>
             <div className="space-y-1">
               <p className="text-sm font-medium text-ink">{placeholderHint}</p>
-              <p className="font-mono text-[11px] text-ink-dim">
+              <p className="font-mono text-[13px] text-ink-dim">
                 纯浏览器本地预览 · 文件不会上传到任何服务器
               </p>
             </div>
@@ -271,7 +271,7 @@ export function DropPreviewShell({
       {controls && <div className="border-t border-line bg-surface-1 px-3 py-2.5">{controls}</div>}
 
       {/* Status bar */}
-      <div className="flex flex-wrap items-center justify-between gap-2 border-t border-line bg-surface-0 px-3 py-1.5 font-mono text-[11px] text-ink-dim">
+      <div className="flex flex-wrap items-center justify-between gap-2 border-t border-line bg-surface-0 px-3 py-1.5 font-mono text-[13px] text-ink-dim">
         {error ? (
           <span className="text-red-400">{error}</span>
         ) : image ? (

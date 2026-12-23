@@ -28,13 +28,13 @@ export function ControlCard({
       >
         <div className="flex items-center gap-2 min-w-0">
           {step && (
-            <span className="inline-flex h-5 min-w-5 items-center justify-center rounded-md border border-accent/25 bg-accent-dim px-1 font-mono text-[10px] font-semibold text-accent">
+            <span className="inline-flex h-5 min-w-5 items-center justify-center rounded-md border border-accent/25 bg-accent-dim px-1 font-mono text-[12px] font-semibold text-accent">
               {step}
             </span>
           )}
           <div className="min-w-0">
             <div className="truncate text-xs font-semibold text-ink">{title}</div>
-            {subtitle && <div className="truncate text-[11px] text-ink-dim">{subtitle}</div>}
+            {subtitle && <div className="truncate text-[13px] text-ink-dim">{subtitle}</div>}
           </div>
         </div>
         <ChevronDown
@@ -62,8 +62,8 @@ export function FieldRow({
   return (
     <div className="space-y-1.5">
       <div className="flex items-center justify-between gap-2">
-        <span className="text-[11px] font-medium text-ink-muted">{label}</span>
-        {value !== undefined && <span className="font-mono text-[11px] text-ink">{value}</span>}
+        <span className="text-[13px] font-medium text-ink-muted">{label}</span>
+        {value !== undefined && <span className="font-mono text-[13px] text-ink">{value}</span>}
       </div>
       {children}
     </div>

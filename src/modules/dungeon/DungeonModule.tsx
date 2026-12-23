@@ -437,7 +437,7 @@ export function DungeonModule() {
   const { lang, tr } = useI18n()
   const canvasRef = useRef<HTMLCanvasElement>(null)
 
-  const [engineMode, setEngineMode] = useState<EngineMode>('live')
+  const [engineMode, setEngineMode] = useState<EngineMode>('local')
   const [mapKind, setMapKind] = useState<FantasyMapKind>('dungeon')
 
   // Live Watabou embed parameters
@@ -665,20 +665,8 @@ export function DungeonModule() {
           })}
         </div>
 
-        {/* Engine Switcher: Watabou Live vs Local Offline */}
+        {/* Engine Switcher: Local Offline (default) vs Watabou Live */}
         <div className="flex items-center gap-1 rounded-lg bg-surface-2 p-1">
-          <button
-            type="button"
-            onClick={() => setEngineMode('live')}
-            className={`inline-flex items-center gap-1.5 rounded-md px-2.5 py-1 text-xs font-semibold transition-colors ${
-              engineMode === 'live'
-                ? 'bg-accent text-white shadow-xs'
-                : 'text-ink-muted hover:text-ink'
-            }`}
-          >
-            <Globe className="h-3.5 w-3.5" />
-            <span>{tr('原版在线（完整 3D/SVG）', 'Watabou Live')}</span>
-          </button>
           <button
             type="button"
             onClick={() => setEngineMode('local')}
@@ -691,6 +679,18 @@ export function DungeonModule() {
             <Cpu className="h-3.5 w-3.5" />
             <span>{tr('本地离线（含像素瓦片）', 'Local Offline')}</span>
           </button>
+          <button
+            type="button"
+            onClick={() => setEngineMode('live')}
+            className={`inline-flex items-center gap-1.5 rounded-md px-2.5 py-1 text-xs font-semibold transition-colors ${
+              engineMode === 'live'
+                ? 'bg-accent text-white shadow-xs'
+                : 'text-ink-muted hover:text-ink'
+            }`}
+          >
+            <Globe className="h-3.5 w-3.5" />
+            <span>{tr('原版在线（完整 3D/SVG）', 'Watabou Live')}</span>
+          </button>
         </div>
       </div>
 
@@ -700,9 +700,9 @@ export function DungeonModule() {
           {/* Left: Chinese Parameter Console for Watabou Live */}
           <div className="space-y-3">
             <div className="rounded-xl border border-line bg-surface-1 p-3 shadow-xs space-y-2">
-              <div className="flex items-center justify-between text-[11px] font-medium text-ink-muted">
+              <div className="flex items-center justify-between text-[13px] font-medium text-ink-muted">
                 <span>{tr('随机种子 (Seed)', 'Random Seed')}</span>
-                <span className="font-mono text-[10px] text-ink-dim">URL Sync</span>
+                <span className="font-mono text-[12px] text-ink-dim">URL Sync</span>
               </div>
               <div className="flex items-center gap-2">
                 <input
@@ -811,7 +811,7 @@ export function DungeonModule() {
                         key={tag.id}
                         type="button"
                         onClick={() => toggleLiveTag(tag.id)}
-                        className={`rounded-lg border px-2.5 py-1 text-[11px] font-medium transition-colors ${
+                        className={`rounded-lg border px-2.5 py-1 text-[13px] font-medium transition-colors ${
                           active
                             ? 'border-accent bg-accent text-white shadow-xs'
                             : 'border-line bg-surface-0 text-ink-muted hover:border-accent/50 hover:text-ink'
@@ -827,7 +827,7 @@ export function DungeonModule() {
                   <button
                     type="button"
                     onClick={() => setSelectedTags((prev) => ({ ...prev, [mapKind]: [] }))}
-                    className="text-[11px] font-medium text-accent hover:underline"
+                    className="text-[13px] font-medium text-accent hover:underline"
                   >
                     {tr('清空已选 Tags（纯随机）', 'Clear tags (pure random)')}
                   </button>
@@ -862,7 +862,7 @@ export function DungeonModule() {
                 <span className="text-xs font-semibold text-ink">
                   {lang === 'zh' ? liveSpec.titleZh : liveSpec.titleEn}
                 </span>
-                <span className="truncate font-mono text-[10px] text-ink-dim">
+                <span className="truncate font-mono text-[12px] text-ink-dim">
                   seed={liveSeed}
                   {currentTags.length > 0 ? ` · ${currentTags.join(', ')}` : ''}
                 </span>
@@ -872,7 +872,7 @@ export function DungeonModule() {
                 <button
                   type="button"
                   onClick={handleRoll}
-                  className="inline-flex items-center gap-1 rounded-md border border-line bg-surface-1 px-2 py-1 font-mono text-[10px] text-ink-muted hover:border-accent/50 hover:text-accent"
+                  className="inline-flex items-center gap-1 rounded-md border border-line bg-surface-1 px-2 py-1 font-mono text-[12px] text-ink-muted hover:border-accent/50 hover:text-accent"
                 >
                   <Shuffle className="h-3 w-3" />
                   <span>{tr('换一张', 'Reroll')}</span>
@@ -880,7 +880,7 @@ export function DungeonModule() {
                 <button
                   type="button"
                   onClick={() => setIframeKey((k) => k + 1)}
-                  className="inline-flex items-center gap-1 rounded-md border border-line bg-surface-1 px-2 py-1 font-mono text-[10px] text-ink-muted hover:border-accent/50 hover:text-accent"
+                  className="inline-flex items-center gap-1 rounded-md border border-line bg-surface-1 px-2 py-1 font-mono text-[12px] text-ink-muted hover:border-accent/50 hover:text-accent"
                   title={tr('重载原版画布', 'Reload embed')}
                 >
                   <RefreshCw className="h-3 w-3" />
@@ -890,7 +890,7 @@ export function DungeonModule() {
                   href={liveUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1 rounded-md border border-line bg-surface-1 px-2 py-1 font-mono text-[10px] text-ink-muted hover:border-accent/50 hover:text-accent"
+                  className="inline-flex items-center gap-1 rounded-md border border-line bg-surface-1 px-2 py-1 font-mono text-[12px] text-ink-muted hover:border-accent/50 hover:text-accent"
                 >
                   <ExternalLink className="h-3 w-3" />
                   <span>{tr('全屏', 'Open')}</span>
@@ -908,7 +908,7 @@ export function DungeonModule() {
               />
             </div>
 
-            <div className="flex flex-wrap items-center justify-between gap-2 border-t border-line bg-surface-0 px-3.5 py-1.5 font-mono text-[10px] text-ink-dim">
+            <div className="flex flex-wrap items-center justify-between gap-2 border-t border-line bg-surface-0 px-3.5 py-1.5 font-mono text-[12px] text-ink-dim">
               <span>
                 {tr(
                   '提示：在画布内点击右键可导出高清 PNG / 完整 SVG / JSON / 3D，滚轮缩放、拖拽平移',
@@ -963,7 +963,7 @@ export function DungeonModule() {
                         key={val}
                         type="button"
                         onClick={() => setLayout(val)}
-                        className={`rounded py-1 text-[11px] font-medium ${
+                        className={`rounded py-1 text-[13px] font-medium ${
                           layout === val ? 'bg-accent text-white' : 'text-ink-muted hover:text-ink'
                         }`}
                       >
@@ -987,7 +987,7 @@ export function DungeonModule() {
                       key={val}
                       type="button"
                       onClick={() => setSize(val)}
-                      className={`rounded py-1 text-[11px] font-medium ${
+                      className={`rounded py-1 text-[13px] font-medium ${
                         size === val ? 'bg-accent text-white' : 'text-ink-muted hover:text-ink'
                       }`}
                     >
@@ -1060,7 +1060,7 @@ export function DungeonModule() {
                       key={val}
                       type="button"
                       onClick={() => setTheme(val)}
-                      className={`rounded-lg border px-2 py-1.5 text-[11px] font-medium transition-colors ${
+                      className={`rounded-lg border px-2 py-1.5 text-[13px] font-medium transition-colors ${
                         theme === val
                           ? 'border-accent bg-accent text-white'
                           : 'border-line bg-surface-0 text-ink-muted hover:text-ink'
@@ -1168,7 +1168,7 @@ export function DungeonModule() {
                 <button
                   type="button"
                   onClick={handleRoll}
-                  className="inline-flex items-center gap-1 rounded-md border border-line bg-surface-1 px-2 py-1 font-mono text-[10px] text-ink-muted hover:border-accent/50 hover:text-accent"
+                  className="inline-flex items-center gap-1 rounded-md border border-line bg-surface-1 px-2 py-1 font-mono text-[12px] text-ink-muted hover:border-accent/50 hover:text-accent"
                   title={tr('换一张随机地图', 'Generate new seed')}
                 >
                   <RefreshCw className="h-3 w-3" />
@@ -1200,7 +1200,7 @@ export function DungeonModule() {
                   {legendEntries.map((item) => (
                     <span
                       key={item.key}
-                      className="inline-flex items-center gap-1.5 rounded-lg border border-line bg-surface-0 px-2.5 py-1 text-[11px] font-medium text-ink"
+                      className="inline-flex items-center gap-1.5 rounded-lg border border-line bg-surface-0 px-2.5 py-1 text-[13px] font-medium text-ink"
                     >
                       <span className="flex items-center justify-center">{item.icon}</span>
                       <span>{lang === 'zh' ? item.labelZh : item.labelEn}</span>
@@ -1211,7 +1211,7 @@ export function DungeonModule() {
 
               {mapKind === 'dungeon' && dungeon && (
                 <div className="border-t border-line/70 pt-3">
-                  <div className="mb-2 text-[11px] font-medium text-ink-dim">
+                  <div className="mb-2 text-[13px] font-medium text-ink-dim">
                     {tr('房间编号与尺寸（导出 JSON 同步包含）', 'Room Index & Size (Included in JSON)')}
                   </div>
                   <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 md:grid-cols-4">
@@ -1221,14 +1221,14 @@ export function DungeonModule() {
                         className="flex items-center justify-between gap-2 rounded-lg border border-line/80 bg-surface-0 px-2.5 py-1.5 text-xs"
                       >
                         <div className="flex items-center gap-1.5 min-w-0">
-                          <span className="flex h-4.5 w-4.5 shrink-0 items-center justify-center rounded-full bg-accent text-[10px] font-mono font-bold text-white">
+                          <span className="flex h-4.5 w-4.5 shrink-0 items-center justify-center rounded-full bg-accent text-[12px] font-mono font-bold text-white">
                             {room.id}
                           </span>
                           <span className="truncate font-medium text-ink">
                             {lang === 'zh' ? room.roleZh : room.roleEn}
                           </span>
                         </div>
-                        <span className="shrink-0 font-mono text-[10px] text-ink-dim">
+                        <span className="shrink-0 font-mono text-[12px] text-ink-dim">
                           {room.w}×{room.h}
                         </span>
                       </div>

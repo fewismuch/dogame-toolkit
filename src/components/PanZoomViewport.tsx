@@ -179,13 +179,13 @@ export function PanZoomViewport({
       <div className="flex flex-wrap items-center justify-between gap-2 border-b border-line bg-surface-2/80 px-3.5 py-2">
         <div className="flex items-center gap-2 min-w-0">
           <span className="text-xs font-semibold text-ink">{title}</span>
-          {meta && <span className="truncate font-mono text-[11px] text-ink-dim">{meta}</span>}
+          {meta && <span className="truncate font-mono text-[13px] text-ink-dim">{meta}</span>}
         </div>
 
         <div className="flex flex-wrap items-center gap-1.5">
           {headerRight}
 
-          <div className="flex items-center rounded-md border border-line bg-surface-1 p-0.5 font-mono text-[10px]">
+          <div className="flex items-center rounded-md border border-line bg-surface-1 p-0.5 font-mono text-[12px]">
             <button
               type="button"
               onClick={() => zoomAtPoint(1 / 1.25)}
@@ -219,7 +219,7 @@ export function PanZoomViewport({
           <button
             type="button"
             onClick={() => setPixelated((v) => !v)}
-            className={`inline-flex items-center gap-1 rounded-md border px-2 py-1 font-mono text-[10px] transition-colors ${
+            className={`inline-flex items-center gap-1 rounded-md border px-2 py-1 font-mono text-[12px] transition-colors ${
               pixelated
                 ? 'border-accent/35 bg-accent-dim text-accent font-semibold'
                 : 'border-line bg-surface-1 text-ink-muted hover:text-ink'
@@ -233,7 +233,7 @@ export function PanZoomViewport({
           <button
             type="button"
             onClick={nextBackdrop}
-            className="rounded-md border border-line bg-surface-1 px-2 py-1 font-mono text-[10px] text-ink-muted hover:text-ink transition-colors"
+            className="rounded-md border border-line bg-surface-1 px-2 py-1 font-mono text-[12px] text-ink-muted hover:text-ink transition-colors"
             title={tr('切换画布底色', 'Cycle backdrop')}
           >
             {backdropLabel}
@@ -266,14 +266,14 @@ export function PanZoomViewport({
         </div>
 
         {/* Subtle gesture hint */}
-        <div className="pointer-events-none absolute right-2.5 bottom-2.5 rounded-md border border-line/70 bg-surface-1/85 px-2 py-0.5 font-mono text-[10px] text-ink-dim backdrop-blur-xs">
+        <div className="pointer-events-none absolute right-2.5 bottom-2.5 rounded-md border border-line/70 bg-surface-1/85 px-2 py-0.5 font-mono text-[12px] text-ink-dim backdrop-blur-xs">
           {tr('拖拽 / 双指平移 · 捏合 / ⌘滚轮缩放 · 双击复位', 'Drag / 2-finger pan · Pinch / Ctrl+scroll zoom · Double-click fit')}
         </div>
       </div>
 
       {/* Footer */}
       {(footerLeft || footerRight) && (
-        <div className="flex flex-wrap items-center justify-between gap-2 border-t border-line bg-surface-0 px-3.5 py-1.5 font-mono text-[11px] text-ink-dim">
+        <div className="flex flex-wrap items-center justify-between gap-2 border-t border-line bg-surface-0 px-3.5 py-1.5 font-mono text-[13px] text-ink-dim">
           <div className="truncate">{footerLeft}</div>
           <div className="shrink-0">{footerRight}</div>
         </div>

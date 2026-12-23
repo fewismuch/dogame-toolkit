@@ -396,7 +396,7 @@ export function SpritesheetModule() {
               key={id}
               type="button"
               onClick={() => setImportTab(id)}
-              className={`flex flex-col items-center gap-1 rounded-md py-1.5 text-[10px] font-medium transition-colors ${
+              className={`flex flex-col items-center gap-1 rounded-md py-1.5 text-[12px] font-medium transition-colors ${
                 importTab === id
                   ? 'bg-accent/20 text-accent'
                   : 'text-ink-muted hover:text-ink'
@@ -522,7 +522,7 @@ export function SpritesheetModule() {
             >
               <Film className="h-5 w-5 text-accent" />
               <span className="text-xs font-medium text-ink">{tr('选择动态 GIF 文件', 'Select Animated GIF')}</span>
-              <span className="font-mono text-[10px] text-ink-dim">
+              <span className="font-mono text-[12px] text-ink-dim">
                 {tr('拆帧后可逐帧删改、重排并导出精灵表', 'Edit, reorder frames & export as spritesheet')}
               </span>
             </button>
@@ -672,7 +672,7 @@ export function SpritesheetModule() {
             >
               <ImagePlus className="h-5 w-5 text-accent" />
               <span className="text-xs font-medium text-ink">{tr('批量选择多张 PNG / WebP', 'Select multiple PNG / WebP files')}</span>
-              <span className="font-mono text-[10px] text-ink-dim">{tr('支持一次性拖入或框选序列帧', 'Drop or multi-select frames at once')}</span>
+              <span className="font-mono text-[12px] text-ink-dim">{tr('支持一次性拖入或框选序列帧', 'Drop or multi-select frames at once')}</span>
             </button>
           </ControlCard>
         )}
@@ -747,7 +747,7 @@ export function SpritesheetModule() {
 
         <p
           role="status"
-          className={`rounded-md border px-3 py-2 text-[11px] leading-relaxed ${
+          className={`rounded-md border px-3 py-2 text-[13px] leading-relaxed ${
             status.isError
               ? 'border-rose-200 bg-rose-50 text-rose-700 dark:border-rose-800/70 dark:bg-rose-950/40 dark:text-rose-300'
               : 'border-line bg-surface-1 text-ink-muted'
@@ -781,7 +781,7 @@ export function SpritesheetModule() {
             <div className="flex flex-col items-center gap-2 text-center text-ink-dim">
               <Film className="h-7 w-7 opacity-45" />
               <div className="text-xs text-ink-muted">{tr('拖入精灵表、GIF、视频或多张 PNG 序列帧', 'Drop spritesheet, GIF, video, or PNG frames here')}</div>
-              <div className="font-mono text-[11px]">{tr('支持空格键播放/暂停 · 洋葱皮叠加预览', 'Space to play/pause · Onion skin overlay')}</div>
+              <div className="font-mono text-[13px]">{tr('支持空格键播放/暂停 · 洋葱皮叠加预览', 'Space to play/pause · Onion skin overlay')}</div>
             </div>
           }
           footerLeft={
@@ -841,7 +841,7 @@ export function SpritesheetModule() {
           </div>
 
           <div className="flex items-center gap-2">
-            <span className="font-mono text-[11px] text-ink-dim">FPS</span>
+            <span className="font-mono text-[13px] text-ink-dim">FPS</span>
             <input
               type="range"
               min={1}
@@ -853,7 +853,7 @@ export function SpritesheetModule() {
             <span className="w-7 font-mono text-xs text-ink">{fps}</span>
           </div>
 
-          <div className="flex items-center rounded border border-line bg-surface-0 p-0.5 text-[11px]">
+          <div className="flex items-center rounded border border-line bg-surface-0 p-0.5 text-[13px]">
             {(
               [
                 ['forward', tr('正向', 'Fwd')],
@@ -877,7 +877,7 @@ export function SpritesheetModule() {
           <button
             type="button"
             onClick={() => setOnionSkin((v) => !v)}
-            className={`rounded border px-2 py-1 text-[11px] transition-colors ${
+            className={`rounded border px-2 py-1 text-[13px] transition-colors ${
               onionSkin
                 ? 'border-accent/50 bg-accent-dim text-accent'
                 : 'border-line bg-surface-0 text-ink-muted hover:text-ink'
@@ -889,7 +889,7 @@ export function SpritesheetModule() {
           <button
             type="button"
             onClick={() => setFlipX((v) => !v)}
-            className={`inline-flex items-center gap-1 rounded border px-2 py-1 text-[11px] transition-colors ${
+            className={`inline-flex items-center gap-1 rounded border px-2 py-1 text-[13px] transition-colors ${
               flipX
                 ? 'border-accent/50 bg-accent-dim text-accent'
                 : 'border-line bg-surface-0 text-ink-muted hover:text-ink'
@@ -904,10 +904,10 @@ export function SpritesheetModule() {
         {frames.length > 0 && (
           <div className="rounded-lg border border-line bg-surface-1 p-3.5">
             <div className="mb-2.5 flex flex-wrap items-center justify-between gap-2">
-              <span className="font-mono text-[11px] font-semibold uppercase tracking-wider text-ink-muted">
+              <span className="font-mono text-[13px] font-semibold uppercase tracking-wider text-ink-muted">
                 {tr(`非破坏式帧时间轴 · 已启用 ${activeFrames.length} / ${frames.length} 帧`, `Non-Destructive Timeline · ${activeFrames.length} / ${frames.length} Active`)}
               </span>
-              <div className="flex items-center gap-1.5 text-[11px]">
+              <div className="flex items-center gap-1.5 text-[13px]">
                 <button
                   type="button"
                   onClick={() => setFrames((prev) => prev.map((f) => ({ ...f, enabled: true })))}
@@ -958,7 +958,7 @@ export function SpritesheetModule() {
                     </button>
 
                     <div className="flex items-center justify-between border-t border-line px-1.5 py-1">
-                      <span className="truncate font-mono text-[9px] text-ink-dim" title={frame.label}>
+                      <span className="truncate font-mono text-[11px] text-ink-dim" title={frame.label}>
                         #{idx + 1}
                       </span>
                       <div className="flex items-center gap-0.5">

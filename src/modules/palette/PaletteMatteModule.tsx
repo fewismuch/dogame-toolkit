@@ -277,7 +277,7 @@ export function PaletteMatteModule() {
             >
               <div className="min-w-0">
                 <div className="text-xs font-semibold text-ink">{tr('上传精灵图 / 绿幕素材', 'Upload Sprite / Keying Image')}</div>
-                <div className="truncate font-mono text-[11px] text-ink-dim">
+                <div className="truncate font-mono text-[13px] text-ink-dim">
                   {sourceName || 'PNG / WebP / JPG'}
                 </div>
               </div>
@@ -301,7 +301,7 @@ export function PaletteMatteModule() {
                     <button
                       type="button"
                       onClick={() => setMatteMode('flood')}
-                      className={`rounded py-1 text-[11px] font-medium ${
+                      className={`rounded py-1 text-[13px] font-medium ${
                         matteMode === 'flood' ? 'bg-accent/20 text-accent' : 'text-ink-muted'
                       }`}
                     >
@@ -310,7 +310,7 @@ export function PaletteMatteModule() {
                     <button
                       type="button"
                       onClick={() => setMatteMode('global')}
-                      className={`rounded py-1 text-[11px] font-medium ${
+                      className={`rounded py-1 text-[13px] font-medium ${
                         matteMode === 'global' ? 'bg-accent/20 text-accent' : 'text-ink-muted'
                       }`}
                     >
@@ -330,7 +330,7 @@ export function PaletteMatteModule() {
                       type="button"
                       disabled={!sourceBuffer}
                       onClick={() => setPicking((v) => !v)}
-                      className={`ml-auto inline-flex items-center gap-1 rounded border px-2 py-1 text-[11px] disabled:opacity-40 ${
+                      className={`ml-auto inline-flex items-center gap-1 rounded border px-2 py-1 text-[13px] disabled:opacity-40 ${
                         picking
                           ? 'border-accent bg-accent-dim text-accent'
                           : 'border-line bg-surface-0 text-ink-muted hover:text-ink'
@@ -405,7 +405,7 @@ export function PaletteMatteModule() {
             title={tr('双背景差值抠图', 'Dual-Backdrop Difference Matte')}
             subtitle={tr('纯黑底 + 纯白底精确反解半透明 Alpha', 'Exact semi-transparent alpha from black + white pairs')}
           >
-            <p className="text-[11px] leading-relaxed text-ink-dim">
+            <p className="text-[13px] leading-relaxed text-ink-dim">
               {tr('分别上传同一主体在纯黑底与纯白底上的两张同分辨率图片，通过差值算法精确保留光效、烟雾与半透明材质。', 'Upload the same subject on pure black and pure white backdrops at identical resolution to recover exact alpha for glow, smoke, and translucency.')}
             </p>
             <input
@@ -435,8 +435,8 @@ export function PaletteMatteModule() {
                 className="flex flex-col items-center gap-1 rounded border border-dashed border-line-strong bg-slate-900 p-3 text-center text-white hover:border-accent/60"
               >
                 <Layers className="h-4 w-4 text-ink-muted" />
-                <span className="text-[11px] font-medium text-white">{tr('黑底图', 'Black BG')}</span>
-                <span className="max-w-full truncate font-mono text-[10px] text-slate-300">
+                <span className="text-[13px] font-medium text-white">{tr('黑底图', 'Black BG')}</span>
+                <span className="max-w-full truncate font-mono text-[12px] text-slate-300">
                   {blackBg ? blackBg.name : tr('点击上传', 'Upload')}
                 </span>
               </button>
@@ -446,8 +446,8 @@ export function PaletteMatteModule() {
                 className="flex flex-col items-center gap-1 rounded border border-dashed border-line-strong bg-white p-3 text-center text-slate-900 hover:border-accent/60"
               >
                 <Layers className="h-4 w-4 text-ink" />
-                <span className="text-[11px] font-medium text-slate-900">{tr('白底图', 'White BG')}</span>
-                <span className="max-w-full truncate font-mono text-[10px] text-ink-dim">
+                <span className="text-[13px] font-medium text-slate-900">{tr('白底图', 'White BG')}</span>
+                <span className="max-w-full truncate font-mono text-[12px] text-ink-dim">
                   {whiteBg ? whiteBg.name : tr('点击上传', 'Upload')}
                 </span>
               </button>
@@ -506,7 +506,7 @@ export function PaletteMatteModule() {
                     key={preset}
                     type="button"
                     onClick={() => setColorCount(preset)}
-                    className={`rounded border px-2 py-0.5 font-mono text-[10px] ${
+                    className={`rounded border px-2 py-0.5 font-mono text-[12px] ${
                       colorCount === preset
                         ? 'border-accent bg-accent-dim text-accent'
                         : 'border-line bg-surface-0 text-ink-muted hover:text-ink'
@@ -546,21 +546,21 @@ export function PaletteMatteModule() {
               <button
                 type="button"
                 onClick={handleDownloadGpl}
-                className="rounded border border-line-strong bg-surface-2 py-1.5 font-mono text-[11px] text-ink hover:border-accent/60 hover:text-accent"
+                className="rounded border border-line-strong bg-surface-2 py-1.5 font-mono text-[13px] text-ink hover:border-accent/60 hover:text-accent"
               >
                 {tr('.GPL 色板', '.GPL Palette')}
               </button>
               <button
                 type="button"
                 onClick={handleDownloadJson}
-                className="rounded border border-line-strong bg-surface-2 py-1.5 font-mono text-[11px] text-ink hover:border-accent/60 hover:text-accent"
+                className="rounded border border-line-strong bg-surface-2 py-1.5 font-mono text-[13px] text-ink hover:border-accent/60 hover:text-accent"
               >
                 .JSON
               </button>
               <button
                 type="button"
                 onClick={handleDownloadStrip}
-                className="rounded border border-line-strong bg-surface-2 py-1.5 font-mono text-[11px] text-ink hover:border-accent/60 hover:text-accent"
+                className="rounded border border-line-strong bg-surface-2 py-1.5 font-mono text-[13px] text-ink hover:border-accent/60 hover:text-accent"
               >
                 {tr('PNG 色卡', 'PNG Swatch')}
               </button>
@@ -569,7 +569,7 @@ export function PaletteMatteModule() {
         </div>
 
         {displayError && (
-          <p className="rounded-md border border-red-500/40 bg-red-500/10 px-3 py-2 text-[11px] text-red-300">
+          <p className="rounded-md border border-red-500/40 bg-red-500/10 px-3 py-2 text-[13px] text-red-300">
             {displayError}
           </p>
         )}
@@ -631,11 +631,11 @@ export function PaletteMatteModule() {
         {processed.palette.length > 0 && (
           <div className="rounded-lg border border-line bg-surface-1 p-3.5">
             <div className="mb-2.5 flex items-center justify-between">
-              <span className="font-mono text-[11px] font-semibold uppercase tracking-wider text-ink-muted">
+              <span className="font-mono text-[13px] font-semibold uppercase tracking-wider text-ink-muted">
                 {tr(`提取调色板 (${processed.palette.length} 色 · 按明度排序 · 点击复制 HEX)`, `Extracted Palette (${processed.palette.length} colors · sorted by luma · click to copy HEX)`)}
               </span>
               {copiedHex && (
-                <span className="inline-flex items-center gap-1 font-mono text-[11px] text-emerald-600">
+                <span className="inline-flex items-center gap-1 font-mono text-[13px] text-emerald-600">
                   <Check className="h-3 w-3" />
                   {tr('已复制', 'Copied')} {copiedHex}
                 </span>
@@ -654,7 +654,7 @@ export function PaletteMatteModule() {
                     className="h-6 w-full rounded-xs shadow-[inset_0_0_0_1px_rgba(15,23,42,0.12)]"
                     style={{ backgroundColor: hex }}
                   />
-                  <span className="flex items-center gap-0.5 font-mono text-[9px] text-ink-dim group-hover:text-ink">
+                  <span className="flex items-center gap-0.5 font-mono text-[11px] text-ink-dim group-hover:text-ink">
                     {hex.slice(1).toUpperCase()}
                     <Copy className="h-2.5 w-2.5 opacity-0 group-hover:opacity-100" />
                   </span>

@@ -443,7 +443,7 @@ export function PixelModule() {
         >
           <div className="min-w-0">
             <div className="text-xs font-semibold text-ink">{tr('选择原图 / 图集', 'Select Source / Sheet')}</div>
-            <div className="truncate font-mono text-[11px] text-ink-dim">
+            <div className="truncate font-mono text-[13px] text-ink-dim">
               {fileName || 'PNG / WebP / JPG / GIF'}
             </div>
           </div>
@@ -464,7 +464,7 @@ export function PixelModule() {
               type="button"
               disabled={!originalImage}
               onClick={() => setPicking((v) => !v)}
-              className={`ml-auto inline-flex items-center gap-1 rounded border px-2 py-1 text-[11px] transition-colors disabled:opacity-40 ${
+              className={`ml-auto inline-flex items-center gap-1 rounded border px-2 py-1 text-[13px] transition-colors disabled:opacity-40 ${
                 picking
                   ? 'border-accent bg-accent-dim text-accent'
                   : 'border-line bg-surface-0 text-ink-muted hover:text-ink'
@@ -574,7 +574,7 @@ export function PixelModule() {
             </div>
           )}
 
-          <p className="text-[11px] leading-relaxed text-ink-dim">{guideState.note}</p>
+          <p className="text-[13px] leading-relaxed text-ink-dim">{guideState.note}</p>
         </ControlCard>
 
         {/* Step 3: Per-cell pixelation */}
@@ -615,7 +615,7 @@ export function PixelModule() {
                   key={val}
                   type="button"
                   onClick={() => setSampleMethod(val)}
-                  className={`rounded py-1 text-[11px] font-medium transition-colors ${
+                  className={`rounded py-1 text-[13px] font-medium transition-colors ${
                     sampleMethod === val
                       ? 'bg-accent/20 text-accent'
                       : 'text-ink-muted hover:text-ink'
@@ -686,7 +686,7 @@ export function PixelModule() {
 
         <p
           role="status"
-          className={`rounded-md border px-3 py-2 text-[11px] leading-relaxed ${
+          className={`rounded-md border px-3 py-2 text-[13px] leading-relaxed ${
             status.isError
               ? 'border-rose-200 bg-rose-50 text-rose-700 dark:border-rose-800/70 dark:bg-rose-950/40 dark:text-rose-300'
               : 'border-line bg-surface-1 text-ink-muted'
@@ -713,7 +713,7 @@ export function PixelModule() {
             >
               <Upload className="h-6 w-6 text-accent" />
               <div className="text-xs font-medium text-ink">{tr('拖拽图片到此处或点击上传', 'Drop image here or click to upload')}</div>
-              <div className="font-mono text-[11px] text-ink-dim">{tr('支持单张像素图或 N×M 精灵图集', 'Supports single sprite or N×M spritesheets')}</div>
+              <div className="font-mono text-[13px] text-ink-dim">{tr('支持单张像素图或 N×M 精灵图集', 'Supports single sprite or N×M spritesheets')}</div>
             </button>
           }
           footerLeft={picking ? tr('吸管模式：请在画布上点击背景色', 'Eyedropper: click canvas to pick BG') : fileName || tr('等待输入', 'Waiting for input')}
@@ -896,14 +896,14 @@ export function PixelModule() {
 
           {/* Post-generation OKLab Color Reduction Bar */}
           <div className="flex flex-wrap items-center gap-1.5 rounded-lg border border-line bg-surface-1 px-3 py-2.5">
-            <span className="mr-1 font-mono text-[11px] text-ink-dim">{tr('每格减色：', 'Per-Cell Reduce:')}</span>
+            <span className="mr-1 font-mono text-[13px] text-ink-dim">{tr('每格减色：', 'Per-Cell Reduce:')}</span>
             {REDUCE_PRESETS.map((limit) => (
               <button
                 key={limit}
                 type="button"
                 disabled={!resultSize || busy}
                 onClick={() => handleReduceColors(limit)}
-                className={`rounded border px-2 py-1 font-mono text-[11px] transition-colors disabled:opacity-35 ${
+                className={`rounded border px-2 py-1 font-mono text-[13px] transition-colors disabled:opacity-35 ${
                   activeColorLimit === limit
                     ? 'border-accent bg-accent-dim text-accent font-semibold'
                     : 'border-line bg-surface-0 text-ink-muted hover:border-line-strong hover:text-ink'
@@ -916,7 +916,7 @@ export function PixelModule() {
               type="button"
               disabled={!activeColorLimit || busy}
               onClick={handleRestoreColors}
-              className="ml-auto inline-flex items-center gap-1 rounded border border-line bg-surface-0 px-2 py-1 text-[11px] text-ink-muted hover:text-ink disabled:opacity-35"
+              className="ml-auto inline-flex items-center gap-1 rounded border border-line bg-surface-0 px-2 py-1 text-[13px] text-ink-muted hover:text-ink disabled:opacity-35"
             >
               <RotateCcw className="h-3 w-3" />
               <span>{tr('还原原色', 'Reset')}</span>
