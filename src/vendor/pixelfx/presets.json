@@ -1,0 +1,876 @@
+{
+  "arcane/arcane-pop": {
+    "opts": {
+      "parts": {
+        "spark": {
+          "life": 0.5
+        },
+        "mote": {
+          "life": 0.5
+        }
+      }
+    },
+    "flip": false,
+    "bg": "dark",
+    "actor": true,
+    "usePlayer": false,
+    "trim": true,
+    "duration": 0.4666666666666667,
+    "updatedAt": "2026-11-18T01:03:15.900Z"
+  },
+  "arcane/blink-appear": {
+    "opts": {
+      "ring_radius": 20,
+      "ring_squash": 0.4
+    },
+    "flip": false,
+    "bg": "grid",
+    "actor": false,
+    "usePlayer": true,
+    "trim": true,
+    "duration": 1.4,
+    "updatedAt": "2026-11-17T14:08:35.721Z"
+  },
+  "arcane/blink-vanish": {
+    "opts": {
+      "parts": {
+        "spark": {
+          "life": 0.8
+        }
+      },
+      "ring_radius": 20,
+      "ring_squash": 0.4
+    },
+    "flip": false,
+    "bg": "grid",
+    "actor": false,
+    "usePlayer": true,
+    "trim": true,
+    "duration": 1.4,
+    "updatedAt": "2026-11-17T14:08:45.637Z"
+  },
+  "arcane/portal": {
+    "opts": {},
+    "flip": false,
+    "bg": "ground",
+    "actor": true,
+    "usePlayer": false,
+    "trim": true,
+    "duration": 2.9,
+    "updatedAt": "2026-11-17T14:04:03.051Z"
+  },
+  "arcane/rune-circle": {
+    "opts": {
+      "tempo": 2
+    },
+    "flip": false,
+    "bg": "ground",
+    "actor": true,
+    "usePlayer": false,
+    "trim": true,
+    "duration": 2,
+    "updatedAt": "2026-11-14T05:56:55.894Z"
+  },
+  "arcane/star-fall": {
+    "opts": {
+      "land_y_max": 14,
+      "land_y_min": -28
+    },
+    "flip": false,
+    "bg": "dark",
+    "actor": true,
+    "usePlayer": true,
+    "trim": true,
+    "duration": 2.5,
+    "updatedAt": "2026-11-11T10:37:31.903Z"
+  },
+  "explosions/implosion-burst": {
+    "opts": {
+      "radius": 0.9
+    },
+    "flip": false,
+    "bg": "grid",
+    "actor": true,
+    "usePlayer": true,
+    "trim": true,
+    "duration": 0.55,
+    "updatedAt": "2026-11-17T08:08:21.932Z"
+  },
+  "explosions/plasma-explosion": {
+    "opts": {
+      "parts": {
+        "mote": {
+          "life": 0.8
+        },
+        "spark": {
+          "life": 0.5
+        }
+      },
+      "radius": 0.6
+    },
+    "flip": false,
+    "bg": "grid",
+    "actor": true,
+    "usePlayer": true,
+    "trim": true,
+    "duration": 1.2,
+    "updatedAt": "2026-11-16T11:40:14.503Z"
+  },
+  "explosions/small-explosion": {
+    "opts": {
+      "parts": {
+        "spark": {
+          "life": 0.5
+        },
+        "smoke": {
+          "life": 0.5
+        },
+        "debris": {
+          "life": 0.5,
+          "on": false
+        }
+      },
+      "smoke_life": 0.5,
+      "spark_life": 0.5,
+      "rock_life": 0.5,
+      "dust_life": 0.5,
+      "seed": 4128,
+      "smoke_size": 0.6,
+      "ring_radius": 48,
+      "topdown": true,
+      "ground_life": 0.6,
+      "ring": false,
+      "ring_squash": 0.8
+    },
+    "flip": false,
+    "bg": "grid",
+    "actor": true,
+    "usePlayer": false,
+    "trim": true,
+    "duration": 1.7,
+    "updatedAt": "2026-11-19T09:57:42.263Z"
+  },
+  "explosions/smoke-bomb": {
+    "opts": {
+      "parts": {
+        "smoke": {
+          "life": 0.4,
+          "amount": 0.5
+        },
+        "debris": {
+          "life": 0.5,
+          "amount": 0.5
+        },
+        "spark": {
+          "amount": 0.6
+        }
+      }
+    },
+    "flip": false,
+    "bg": "grid",
+    "actor": true,
+    "usePlayer": true,
+    "trim": true,
+    "duration": 2.6,
+    "updatedAt": "2026-11-19T06:11:12.999Z"
+  },
+  "explosions/spell-blast": {
+    "opts": {
+      "palette": [
+        "#1f0b10",
+        "#4a1118",
+        "#8c1d1c",
+        "#cc3a1a",
+        "#f2701f",
+        "#ffae35",
+        "#ffe27a",
+        "#fff8d6"
+      ],
+      "ring_squash": 0.5
+    },
+    "flip": false,
+    "bg": "grid",
+    "actor": true,
+    "usePlayer": true,
+    "trim": true,
+    "duration": 1.5,
+    "updatedAt": "2026-11-19T03:28:11.812Z"
+  },
+  "fire/fire-ring": {
+    "opts": {
+      "ring_squash": 0.7,
+      "ring_radius": 54,
+      "scorch_life": 0.2,
+      "scorch": false
+    },
+    "flip": false,
+    "bg": "grid",
+    "actor": true,
+    "usePlayer": true,
+    "trim": true,
+    "duration": 3.9,
+    "updatedAt": "2026-11-18T14:36:03.559Z"
+  },
+  "fire/fire-tornado": {
+    "opts": {
+      "radius": 2,
+      "height": 90
+    },
+    "flip": false,
+    "bg": "grid",
+    "actor": true,
+    "usePlayer": false,
+    "trim": true,
+    "duration": 2,
+    "updatedAt": "2026-11-19T02:08:38.222Z"
+  },
+  "fire/fireball": {
+    "opts": {},
+    "flip": false,
+    "bg": "dark",
+    "actor": true,
+    "usePlayer": false,
+    "trim": true,
+    "duration": 1.2,
+    "updatedAt": "2026-11-19T01:59:08.574Z"
+  },
+  "fire/meteor-impact": {
+    "opts": {
+      "ring_radius": 96,
+      "ring_squash": 0.7,
+      "debris_life": 0.6,
+      "smoke_life": 0.5,
+      "ground_life": 0.8,
+      "parts": {
+        "spark": {
+          "life": 0.6
+        }
+      },
+      "scorch_squash": 0.3
+    },
+    "flip": false,
+    "bg": "grid",
+    "actor": true,
+    "usePlayer": true,
+    "trim": true,
+    "duration": 2.6,
+    "updatedAt": "2026-11-18T12:55:57.393Z"
+  },
+  "holy/blessing": {
+    "opts": {
+      "topdown": true
+    },
+    "flip": false,
+    "bg": "grid",
+    "actor": true,
+    "usePlayer": true,
+    "trim": true,
+    "duration": 3,
+    "updatedAt": "2026-11-16T09:35:31.036Z"
+  },
+  "holy/divine-shield": {
+    "opts": {},
+    "flip": false,
+    "bg": "grid",
+    "actor": false,
+    "usePlayer": true,
+    "trim": true,
+    "duration": 2.4,
+    "updatedAt": "2026-11-17T14:46:42.557Z"
+  },
+  "holy/holy-pillar": {
+    "opts": {},
+    "flip": false,
+    "bg": "ground",
+    "actor": true,
+    "usePlayer": true,
+    "trim": true,
+    "duration": 3.5,
+    "updatedAt": "2026-11-17T14:46:14.228Z"
+  },
+  "holy/resurrection": {
+    "opts": {},
+    "flip": false,
+    "bg": "ground",
+    "actor": true,
+    "usePlayer": false,
+    "trim": true,
+    "duration": 4.8,
+    "updatedAt": "2026-11-17T15:01:21.545Z"
+  },
+  "holy/smite": {
+    "opts": {
+      "stone": "#8b8a7b",
+      "ring_radius": 48
+    },
+    "flip": false,
+    "bg": "grid",
+    "actor": true,
+    "usePlayer": true,
+    "trim": true,
+    "duration": 2.8,
+    "updatedAt": "2026-11-17T14:48:33.505Z"
+  },
+  "ice/blizzard-vortex": {
+    "opts": {
+      "topdown": true,
+      "tempo": 1.6
+    },
+    "flip": false,
+    "bg": "grid",
+    "actor": true,
+    "usePlayer": true,
+    "trim": true,
+    "duration": 1.25,
+    "updatedAt": "2026-11-19T04:32:00.452Z"
+  },
+  "ice/frost-nova": {
+    "opts": {
+      "ring_squash": 0.3,
+      "crystal_amount": 1.8,
+      "reach": 150,
+      "topdown": true,
+      "crystal_scale": 1.5,
+      "crystal_falloff": 0.7,
+      "crystal_inner": 0.25,
+      "floor_crust": true,
+      "floor": false
+    },
+    "flip": false,
+    "bg": "grid",
+    "actor": false,
+    "usePlayer": true,
+    "trim": true,
+    "duration": 3.4,
+    "updatedAt": "2026-11-16T12:50:02.620Z"
+  },
+  "ice/ice-crystal": {
+    "opts": {
+      "height": 16
+    },
+    "flip": false,
+    "bg": "grid",
+    "actor": true,
+    "usePlayer": false,
+    "trim": true,
+    "duration": 3,
+    "updatedAt": "2026-11-18T08:51:11.750Z"
+  },
+  "ice/snowflake-burst": {
+    "opts": {
+      "flake_life": 0.5,
+      "star_life": 0.5,
+      "seed": 9323
+    },
+    "flip": false,
+    "bg": "grid",
+    "actor": true,
+    "usePlayer": true,
+    "trim": true,
+    "duration": 1.6333333333333333,
+    "updatedAt": "2026-11-16T12:05:25.562Z"
+  },
+  "impacts/blunt-hit": {
+    "opts": {
+      "glow": false,
+      "arrows": false
+    },
+    "flip": false,
+    "bg": "grid",
+    "actor": true,
+    "usePlayer": true,
+    "trim": true,
+    "duration": 0.9,
+    "updatedAt": "2026-11-18T03:39:23.140Z"
+  },
+  "impacts/ground-slam": {
+    "opts": {
+      "reach": 64,
+      "ring_squash": 0.4,
+      "parts": {
+        "smoke": {
+          "life": 0.5
+        },
+        "spark": {
+          "life": 0.5
+        },
+        "debris": {
+          "life": 0.5
+        }
+      },
+      "dust_life": 0.5,
+      "crack_life": 0.5,
+      "rock_amount": 0.5,
+      "topdown": true
+    },
+    "flip": false,
+    "bg": "grid",
+    "actor": true,
+    "usePlayer": true,
+    "trim": true,
+    "duration": 1.6,
+    "updatedAt": "2026-11-16T09:22:02.909Z"
+  },
+  "impacts/heavy-landing": {
+    "opts": {
+      "ring_radius": 80,
+      "ring_squash": 0.6,
+      "rock_life": 0.5,
+      "topdown": true
+    },
+    "flip": false,
+    "bg": "grid",
+    "actor": false,
+    "usePlayer": true,
+    "trim": true,
+    "duration": 1.5666666666666667,
+    "updatedAt": "2026-11-16T09:14:58.566Z"
+  },
+  "impacts/parry": {
+    "opts": {},
+    "flip": false,
+    "bg": "grid",
+    "actor": true,
+    "usePlayer": true,
+    "trim": true,
+    "duration": 1,
+    "updatedAt": "2026-11-17T07:58:15.052Z"
+  },
+  "impacts/spell-burst": {
+    "opts": {},
+    "flip": false,
+    "bg": "dark",
+    "actor": true,
+    "usePlayer": false,
+    "trim": true,
+    "duration": 0.6,
+    "updatedAt": "2026-11-16T15:25:19.636Z"
+  },
+  "impacts/spell-hit": {
+    "opts": {
+      "parts": {
+        "spark": {
+          "amount": 0.5,
+          "life": 0.5
+        },
+        "mote": {
+          "amount": 0.5,
+          "life": 0.5
+        }
+      },
+      "size": 0.8,
+      "glow": false
+    },
+    "flip": false,
+    "bg": "dark",
+    "actor": true,
+    "usePlayer": false,
+    "trim": true,
+    "duration": 0.6,
+    "updatedAt": "2026-11-18T14:08:56.534Z"
+  },
+  "lightning/chain-lightning": {
+    "opts": {},
+    "flip": false,
+    "bg": "grid",
+    "actor": true,
+    "usePlayer": true,
+    "trim": true,
+    "duration": 1.8,
+    "updatedAt": "2026-11-16T10:43:01.328Z"
+  },
+  "lightning/lightning-strike": {
+    "opts": {
+      "bolt_life": 0.5,
+      "parts": {
+        "spark": {
+          "life": 0.5
+        },
+        "smoke": {
+          "life": 0.5
+        }
+      },
+      "spark_life": 0.6,
+      "topdown": true,
+      "darken": false
+    },
+    "flip": false,
+    "bg": "grid",
+    "actor": true,
+    "usePlayer": true,
+    "trim": true,
+    "duration": 2,
+    "updatedAt": "2026-11-16T11:48:25.637Z"
+  },
+  "lightning/sky-bolt": {
+    "opts": {},
+    "flip": false,
+    "bg": "ground",
+    "actor": true,
+    "usePlayer": false,
+    "trim": true,
+    "duration": 1.3666666666666667,
+    "updatedAt": "2026-11-16T12:01:12.880Z"
+  },
+  "melee/claw-swipe": {
+    "opts": {
+      "parts": {
+        "mote": {
+          "on": false
+        },
+        "spark": {
+          "on": false
+        }
+      },
+      "glow": false
+    },
+    "flip": false,
+    "bg": "grid",
+    "actor": true,
+    "usePlayer": true,
+    "trim": true,
+    "duration": 0.9,
+    "updatedAt": "2026-11-17T04:51:39.416Z"
+  },
+  "melee/dagger-flurry": {
+    "opts": {
+      "glow": false,
+      "parts": {
+        "mote": {
+          "on": false
+        },
+        "spark": {
+          "on": false
+        }
+      },
+      "palette": [
+        "#0c1430",
+        "#162c5c",
+        "#1f4f94",
+        "#2f7fcc",
+        "#58b4ec",
+        "#9bdcff",
+        "#d8f4ff",
+        "#ffffff"
+      ]
+    },
+    "flip": false,
+    "bg": "grid",
+    "actor": true,
+    "usePlayer": true,
+    "trim": true,
+    "duration": 1.0333333333333334,
+    "updatedAt": "2026-11-17T06:03:23.596Z"
+  },
+  "melee/double-slash": {
+    "opts": {
+      "palette": [
+        "#0c1430",
+        "#162c5c",
+        "#1f4f94",
+        "#2f7fcc",
+        "#58b4ec",
+        "#9bdcff",
+        "#d8f4ff",
+        "#ffffff"
+      ],
+      "parts": {
+        "mote": {
+          "on": false
+        },
+        "spark": {
+          "amount": 0.25,
+          "life": 0.45,
+          "on": false
+        }
+      },
+      "glow": false
+    },
+    "flip": false,
+    "bg": "black",
+    "actor": true,
+    "usePlayer": true,
+    "trim": true,
+    "duration": 0.8,
+    "updatedAt": "2026-11-16T15:36:59.747Z"
+  },
+  "melee/hammer-smash": {
+    "opts": {
+      "parts": {
+        "debris": {
+          "life": 0.8
+        },
+        "smoke": {
+          "life": 0.8
+        },
+        "spark": {
+          "life": 0.8
+        }
+      },
+      "ring_squash": 0.4,
+      "topdown": true,
+      "glow": false,
+      "crack_life": 0.5,
+      "rock_life": 0.7,
+      "ring_reach": 48
+    },
+    "flip": false,
+    "bg": "grid",
+    "actor": false,
+    "usePlayer": true,
+    "trim": true,
+    "duration": 1.5666666666666667,
+    "updatedAt": "2026-11-17T07:54:50.630Z"
+  },
+  "melee/heavy-cleave": {
+    "opts": {
+      "ring_squash": 0.5,
+      "topdown": true,
+      "parts": {
+        "smoke": {
+          "amount": 0.5,
+          "life": 0.6
+        },
+        "debris": {
+          "life": 0.5
+        },
+        "spark": {
+          "life": 0.5
+        }
+      },
+      "crack_life": 0.8,
+      "ring_reach": 32
+    },
+    "flip": false,
+    "bg": "grid",
+    "actor": true,
+    "usePlayer": true,
+    "trim": true,
+    "duration": 1.6333333333333333,
+    "updatedAt": "2026-11-17T07:44:34.482Z"
+  },
+  "melee/spear-sweep": {
+    "opts": {
+      "parts": {
+        "smoke": {
+          "on": false
+        },
+        "debris": {
+          "on": false
+        },
+        "spark": {
+          "on": false
+        },
+        "mote": {
+          "on": false
+        }
+      },
+      "palette": [
+        "#0c1430",
+        "#162c5c",
+        "#1f4f94",
+        "#2f7fcc",
+        "#58b4ec",
+        "#9bdcff",
+        "#d8f4ff",
+        "#ffffff"
+      ],
+      "glow": false
+    },
+    "flip": false,
+    "bg": "grid",
+    "actor": true,
+    "usePlayer": true,
+    "trim": true,
+    "duration": 0.7666666666666667,
+    "updatedAt": "2026-11-16T15:21:28.069Z"
+  },
+  "melee/spin-slash": {
+    "opts": {
+      "radius": 64,
+      "arc_squash": 0.6,
+      "arc_angle": 5,
+      "parts": {
+        "spark": {
+          "amount": 0.4,
+          "on": false
+        }
+      }
+    },
+    "flip": false,
+    "bg": "grid",
+    "actor": true,
+    "usePlayer": true,
+    "trim": true,
+    "duration": 0.7333333333333333,
+    "updatedAt": "2026-11-17T08:36:59.424Z"
+  },
+  "melee/sword-slash": {
+    "opts": {
+      "parts": {
+        "mote": {
+          "on": false
+        }
+      },
+      "slash_angle": 32,
+      "radius": 32,
+      "glow": false
+    },
+    "flip": false,
+    "bg": "black",
+    "actor": true,
+    "usePlayer": true,
+    "trim": true,
+    "duration": 0.6666666666666666,
+    "updatedAt": "2026-11-17T06:17:27.306Z"
+  },
+  "melee/thrust": {
+    "opts": {
+      "seed": 9572,
+      "parts": {
+        "spark": {
+          "on": false
+        }
+      },
+      "hit_ring": false,
+      "reach": 64,
+      "palette": [
+        "#0c1430",
+        "#162c5c",
+        "#1f4f94",
+        "#2f7fcc",
+        "#58b4ec",
+        "#9bdcff",
+        "#d8f4ff",
+        "#ffffff"
+      ]
+    },
+    "flip": false,
+    "bg": "grid",
+    "actor": true,
+    "usePlayer": true,
+    "trim": true,
+    "duration": 0.6333333333333333,
+    "updatedAt": "2026-11-16T15:27:35.752Z"
+  },
+  "projectiles/laser-bolt": {
+    "opts": {
+      "length": 16,
+      "tail_length": 18,
+      "palette": [
+        "#050308",
+        "#0f0a18",
+        "#1c1230",
+        "#2c1a4a",
+        "#432468",
+        "#5e3290",
+        "#8048b8",
+        "#a970e0"
+      ]
+    },
+    "flip": false,
+    "bg": "grid",
+    "actor": true,
+    "usePlayer": false,
+    "trim": true,
+    "duration": 0.5,
+    "updatedAt": "2026-11-18T13:25:13.363Z"
+  },
+  "projectiles/magic-missile-burst": {
+    "opts": {
+      "parts": {
+        "spark": {
+          "life": 0.4
+        }
+      }
+    },
+    "flip": false,
+    "bg": "grid",
+    "actor": true,
+    "usePlayer": true,
+    "trim": true,
+    "duration": 0.8333333333333334,
+    "updatedAt": "2026-11-17T14:34:51.893Z"
+  },
+  "projectiles/magic-missile-flight": {
+    "opts": {},
+    "flip": false,
+    "bg": "ground",
+    "actor": true,
+    "usePlayer": false,
+    "trim": true,
+    "duration": 0.8,
+    "updatedAt": "2026-11-18T13:24:41.089Z"
+  },
+  "projectiles/plasma-shot": {
+    "opts": {
+      "palette": [
+        "#050308",
+        "#0f0a18",
+        "#1c1230",
+        "#2c1a4a",
+        "#432468",
+        "#5e3290",
+        "#8048b8",
+        "#a970e0"
+      ]
+    },
+    "flip": false,
+    "bg": "grid",
+    "actor": true,
+    "usePlayer": false,
+    "trim": true,
+    "duration": 0.8,
+    "updatedAt": "2026-11-18T13:24:55.577Z"
+  },
+  "scifi/teleporter-pad": {
+    "opts": {
+      "pad": false,
+      "rings": 1,
+      "tempo": 1.5
+    },
+    "flip": false,
+    "bg": "grid",
+    "actor": true,
+    "usePlayer": true,
+    "trim": true,
+    "duration": 1.5999999999999999,
+    "updatedAt": "2026-11-14T10:01:22.403Z"
+  },
+  "shadow/life-steal": {
+    "opts": {},
+    "flip": false,
+    "bg": "ground",
+    "actor": true,
+    "usePlayer": true,
+    "trim": true,
+    "duration": 2.25,
+    "updatedAt": "2026-11-11T10:30:36.750Z"
+  },
+  "shadow/soul-drain": {
+    "opts": {},
+    "flip": false,
+    "bg": "ground",
+    "actor": true,
+    "usePlayer": false,
+    "trim": true,
+    "duration": 3.2,
+    "updatedAt": "2026-11-17T14:42:03.120Z"
+  },
+  "spawn/poof": {
+    "opts": {
+      "parts": {
+        "spark": {
+          "on": false
+        }
+      }
+    },
+    "flip": false,
+    "bg": "ground",
+    "actor": true,
+    "usePlayer": false,
+    "trim": true,
+    "duration": 1.3333333333333333,
+    "updatedAt": "2026-11-18T02:14:31.006Z"
+  }
+}

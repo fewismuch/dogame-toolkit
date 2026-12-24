@@ -59,8 +59,8 @@ export function HomePage({ tools, externalTools, onSelectTool }: HomePageProps) 
           </h1>
           <p className="text-xs leading-relaxed text-ink-muted sm:text-sm">
             {tr(
-              '纯浏览器 2D 游戏资产工作台——涵盖像素校正、抠图调色、精灵动画、法线贴图、游戏音效与程序化地图，所有本地工具零上传运行。',
-              'Browser-native 2D game asset workbench covering pixel art, matting, spritesheets, normal maps, SFX, and procedural maps.',
+              '纯浏览器 2D 游戏资产工作台——涵盖像素校正、抠图调色、精灵动画、技能特效、法线贴图、游戏音效与程序化地图，所有本地工具零上传运行。',
+              'Browser-native 2D game asset workbench covering pixel art, matting, spritesheets, 2D skill VFX, normal maps, SFX, and procedural maps.',
             )}
           </p>
         </div>

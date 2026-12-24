@@ -22,6 +22,7 @@ const CATEGORY_EN: Record<ToolCategory | '全部', string> = {
   像素处理: 'Pixel Art',
   抠图与色彩: 'Matting & Color',
   动画与图集: 'Sprites & Anim',
+  技能特效: '2D Skill VFX',
   光影与材质: 'Lighting & Maps',
   音效合成: 'Audio & SFX',
   地图与关卡: 'Maps & Levels',

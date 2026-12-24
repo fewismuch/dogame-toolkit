@@ -13,6 +13,7 @@ import GIF from 'gif.js'
 import gifWorkerCode from 'gif.js/dist/gif.worker.js?raw'
 import { decompressFrames, parseGIF } from 'gifuct-js'
 import JSZip from 'jszip'
+import { encodeTransparentGif } from './gifEncoder.ts'
 import { chromaKeyMatte } from './matting.ts'
 import type { ChromaKeyOptions } from './matting.ts'
 
@@ -385,7 +386,32 @@ export async function encodeFramesToGif(
 
   const width = Math.max(...active.map((f) => f.width))
   const height = Math.max(...active.map((f) => f.height))
-  const delay = Math.max(20, Math.round(1000 / Math.max(1, options.fps)))
+  const delayMs = Math.max(20, Math.round(1000 / Math.max(1, options.fps)))
+
+  const scratch = document.createElement('canvas')
+  scratch.width = width
+  scratch.height = height
+  const sCtx = scratch.getContext('2d', { willReadFrequently: true })!
+
+  if (options.transparent) {
+    const gifFrames = active.map((frame) => {
+      sCtx.clearRect(0, 0, width, height)
+      const ox = Math.floor((width - frame.width) / 2)
+      const oy = Math.floor((height - frame.height) / 2)
+      sCtx.drawImage(frame.canvas, ox, oy)
+      return {
+        imageData: sCtx.getImageData(0, 0, width, height),
+        delayMs: frame.delayMs || delayMs,
+      }
+    })
+    return encodeTransparentGif(gifFrames, {
+      width,
+      height,
+      transparent: true,
+      alphaThreshold: 64,
+    })
+  }
+
   const workerBlob = new Blob([gifWorkerCode], { type: 'application/javascript' })
   const workerUrl = URL.createObjectURL(workerBlob)
 
@@ -397,24 +423,15 @@ export async function encodeFramesToGif(
         width,
         height,
         workerScript: workerUrl,
-        transparent: options.transparent ? 0x00ff00 : null,
+        transparent: null,
       })
-
-      const scratch = document.createElement('canvas')
-      scratch.width = width
-      scratch.height = height
-      const sCtx = scratch.getContext('2d')!
 
       for (const frame of active) {
         sCtx.clearRect(0, 0, width, height)
-        if (options.transparent) {
-          sCtx.fillStyle = '#00ff00'
-          sCtx.fillRect(0, 0, width, height)
-        }
         const ox = Math.floor((width - frame.width) / 2)
         const oy = Math.floor((height - frame.height) / 2)
         sCtx.drawImage(frame.canvas, ox, oy)
-        gif.addFrame(scratch, { copy: true, delay, dispose: 2 })
+        gif.addFrame(scratch, { copy: true, delay: delayMs })
       }
 
       gif.on('finished', (blob) => resolve(blob))

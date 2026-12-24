@@ -6,6 +6,7 @@ import { paletteTool } from './palette/index.ts'
 import { pixelTool } from './pixel/index.ts'
 import { sfxTool } from './sfx/index.ts'
 import { spritesheetTool } from './spritesheet/index.ts'
+import { vfxTool } from './vfx/index.ts'
 
 /**
  * Central tool plugin registry.
@@ -15,6 +16,7 @@ export const REGISTERED_TOOLS: ToolPlugin[] = [
   pixelTool,
   paletteTool,
   spritesheetTool,
+  vfxTool,
   normalTool,
   sfxTool,
   dungeonTool,
